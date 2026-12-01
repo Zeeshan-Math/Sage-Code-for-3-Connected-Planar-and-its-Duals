@@ -1,6 +1,6 @@
 # Sage-Code-for-3-Connected-Planar-and-its-Duals
 
-# Firstly, here is a code for the zero forcing number that we firstly save in our sage environment. 
+# Firstly, here is a code for the zero forcing number that we firstly save in our sage environment. Please go to edit mode or copy all lines.
 
 def is_zero_forcing_set(G, Z):
     """
