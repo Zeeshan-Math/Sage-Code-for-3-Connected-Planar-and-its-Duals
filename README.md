@@ -60,7 +60,7 @@ def zero_forcing_number(G):
             if is_zero_forcing_set(G, Z):
                 return k
 
-# After saving this code, 3-connected planar and its dual code is ready for work in Sage. 
+# After saving zero forcing code, 3-connected planar and its dual code is ready for work in Sage. 
 
 
 import os
